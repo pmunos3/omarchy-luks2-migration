@@ -1,0 +1,33 @@
+# Move an encrypted Omarchy installation to new hardware
+
+**v2.0.0 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
+
+Keep the installation, replace the chassis. Clone the **whole locked disk** locally on the source computer. Verify every source byte before changing the clone. Move only the verified destination SSD to the receiver, then adapt its boot images in rescue mode. The original stays offline as rollback.
+
+```text
+SOURCE CHASSIS                                RECEIVER CHASSIS
+internal SATA ──USB enclosure──► new NVMe ──► install internally
+      │                          verify       rescue → repair → offline boot
+      └─ original stays offline              old receiver SSD stored separately
+External data volume: map + logs only        Never boot two copies online
+```
+
+> **Bluetooth:** keep wired input available. Inventory paired devices before shutdown. Re-pair **every previously paired Bluetooth device** on the replacement controller and test reconnect after reboot. A disk clone is not a controller migration.
+
+## Read in order
+
+1. [Scope, inventory and cold copy](docs/01-acquisition.md) — stop before the first write until identities are signed off.
+2. [Receiver rescue and boot repair](docs/02-receiver.md) — verify the native disk and the installed boot chain.
+3. [First boot, network and storage growth](docs/03-commissioning.md) — one identity online, one change at a time.
+4. [Bluetooth, acceptance and rollback](docs/04-acceptance.md) — record evidence, not just a successful desktop login.
+5. [Synthetic rehearsal](demo/worksheet.md) · [Blank operator record](templates/record.md) · [References](docs/references.md) · [Release notes](CHANGELOG.md).
+
+**Not an unattended clone script.** This procedure was derived from a completed hardware migration. All example values and fixtures in this release are synthetic. They are not measurements, credentials or valid device selections. Command fragments assume Bash and require local verification. Only the harmless rehearsal uses test data. There is no reason to rerun imaging after a successful migration.
+
+### Applicability
+
+Use this path for a stable x86-64 UEFI machine, single GPT disk, FAT ESP at `/boot`, a standard inline LUKS2 container on the final partition, one Btrfs device with root `@`, and Limine-managed unified kernel images (UKIs). Adapt to the **installed** configuration. Stop for RAID, LVM, detached headers, multi-device Btrfs, TPM-only access, mismatched sector formats, missing signing material, unreadable media or a different boot chain. This is hardware replacement, not creation of two concurrent hosts.
+
+### Distribution boundary
+
+Only distribute the reviewed release archive, not a clone of an older repository, logs, disk images or the completed worksheet. Keep prior history private. Never share passphrases, header backups, Bluetooth keys, SSH host keys or VPN state. See [security and recovery boundaries](SECURITY.md).

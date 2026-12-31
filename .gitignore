@@ -1,0 +1,16 @@
+# Keep real migration artifacts outside this repository.
+*.img
+*.iso
+*.raw
+*.map*
+*.log
+*.tar*
+*.zip
+*.bak
+*.key
+*.pem
+*.env
+*.bin
+private/
+evidence/
+__pycache__/
