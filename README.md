@@ -1,6 +1,6 @@
 # Move an encrypted Omarchy installation to new hardware
 
-**v2.0.0 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
+**v2.0.1 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
 
 Keep the installation, replace the chassis. Clone the **whole locked disk** locally on the source computer. Verify every source byte before changing the clone. Move only the verified destination SSD to the receiver, then adapt its boot images in rescue mode. The original stays offline as rollback.
 
@@ -30,4 +30,17 @@ Use this path for a stable x86-64 UEFI machine, single GPT disk, FAT ESP at `/bo
 
 ### Distribution boundary
 
-Only distribute the reviewed release archive, not a clone of an older repository, logs, disk images or the completed worksheet. Keep prior history private. Never share passphrases, header backups, Bluetooth keys, SSH host keys or VPN state. See [security and recovery boundaries](SECURITY.md).
+When sharing this guide, start from the reviewed public release. Keep real logs, disk images, completed worksheets and private working history out of shared copies. Never share passphrases, header backups, Bluetooth keys, SSH host keys or VPN state. See [security and recovery boundaries](SECURITY.md).
+
+## Licensing and attribution
+
+Copyright © 2026 pmunos3.
+
+- **Documentation — [CC BY 4.0](LICENSE).** This includes the guide, diagrams, templates, synthetic examples and commands embedded in the Markdown. You may share and adapt them, including commercially. Give appropriate credit, link to the license, indicate changes and retain applicable notices. Do not imply endorsement. [Plain-language summary](https://creativecommons.org/licenses/by/4.0/).
+- **Standalone utility scripts — [MIT](scripts/LICENSE).** Project scripts distributed under `scripts/` use MIT unless marked otherwise. Include the copyright and permission notice in copies or substantial portions. This release contains no standalone utility scripts.
+
+These licenses apply to different parts of the project, not as alternatives for the same material. Referenced third-party software retains its own licenses.
+
+**Example credit** (adjust the changes statement to match your use):
+
+> Adapted from [Omarchy LUKS2 Migration](https://github.com/pmunos3/omarchy-luks2-migration) by pmunos3, © 2026, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: shortened the checklist for a classroom lab.
