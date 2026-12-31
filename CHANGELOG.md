@@ -1,5 +1,10 @@
 # Release history
 
+## 2.0.2 — 2026-12-31
+
+- Include the Omega23Gamma logo, website, Twitch link and brand notice in the release archive.
+- Add Step 0 for a 16 GB SystemRescue USB, including download, verification, imaging, reconnect readback and UEFI rehearsal. Extend the private record template.
+
 ## 2.0.1 — 2026-12-31
 
 License the documentation, including embedded commands, under CC BY 4.0. Reserve MIT for standalone utilities in `scripts/`. Add an attribution example. No changes to migration steps.

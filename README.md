@@ -5,7 +5,7 @@
 
 # Move an encrypted Omarchy installation to new hardware
 
-**v2.0.1 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
+**v2.0.2 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
 
 Keep the installation, replace the chassis. Clone the **whole locked disk** locally on the source computer. Verify every source byte before changing the clone. Move only the verified destination SSD to the receiver, then adapt its boot images in rescue mode. The original stays offline as rollback.
 
@@ -21,13 +21,14 @@ External data volume: map + logs only        Never boot two copies online
 
 ## Read in order
 
+0. [Download SystemRescue and image a 16 GB USB](docs/00-systemrescue.md) — verify the ISO, read back the stick and test UEFI boot.
 1. [Scope, inventory and cold copy](docs/01-acquisition.md) — stop before the first write until identities are signed off.
 2. [Receiver rescue and boot repair](docs/02-receiver.md) — verify the native disk and the installed boot chain.
 3. [First boot, network and storage growth](docs/03-commissioning.md) — one identity online, one change at a time.
 4. [Bluetooth, acceptance and rollback](docs/04-acceptance.md) — record evidence, not just a successful desktop login.
 5. [Synthetic rehearsal](demo/worksheet.md) · [Blank operator record](templates/record.md) · [References](docs/references.md) · [Release notes](CHANGELOG.md).
 
-**Not an unattended clone script.** This procedure was derived from a completed hardware migration. All example values and fixtures in this release are synthetic. They are not measurements, credentials or valid device selections. Command fragments assume Bash and require local verification. Only the harmless rehearsal uses test data. There is no reason to rerun imaging after a successful migration.
+**Not an unattended clone script.** This procedure was derived from a completed hardware migration. Hardware examples and rehearsal fixtures in this release are synthetic. They are not measurements, credentials or valid device selections. Command fragments assume Bash and require local verification. Only the harmless rehearsal uses test data. There is no reason to rerun imaging after a successful migration.
 
 ### Applicability
 

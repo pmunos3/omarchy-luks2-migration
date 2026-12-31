@@ -5,7 +5,7 @@
 - Confirm independent backups of irreplaceable data. A rollback disk is not a current backup after cutover. If the source is deteriorating, do not run stress tests, automatic retries or a second read pass. Stop here and use a recovery specialist where needed.
 - Save work, finish pending uploads and inventory local caches, external mounts, application databases and virtual machines. A cloud mount is not a local replica. Record credentials recovery procedures without recording credentials. Confirm local password access, a working wired keyboard and the **Bluetooth re-pair list**.
 - Check recipient fit, cooling and single/double-sided clearance. Verify new disk capacity in **bytes**, not marketing size. Use equal logical sector size through the bridge and internally. A larger disk can retain stale data beyond the copied region: require a trusted empty or separately sanitized target.
-- Download SystemRescue from the publisher, check the published checksum and signature where available. With separate permission to erase the installer stick, create it per publisher instructions. Reconnect, compare the image-length prefix and rehearse UEFI boot on the receiver. Record which disks the rescue kernel sees. Shut that machine down before moving the stick. This rehearsal is not the acquisition.
+- Complete [SystemRescue preparation on a 16 GB flash drive](00-systemrescue.md) before the outage. Require verified media and a receiver UEFI boot test. Keep the map and logs on a different device.
 
 **RUN ON: installed source, before shutdown.** Identify the real backing partition and mapper; `root` below is an example. Set `ENC` to the verified LUKS partition path in the local shell. Use a masked local prompt, never an inline passphrase.
 

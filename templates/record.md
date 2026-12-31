@@ -2,6 +2,8 @@
 
 - Owner, operator, authorization, time zone, outage and rollback deadline:
 - Source and receiver physical models; firmware, power, recovery boot tests:
+- SystemRescue version, ISO bytes, SHA-256, trusted key fingerprint and signature result:
+- Rescue stick erase approval, reconnect identity, exact-length readback, UEFI mode, disk visibility and tools:
 - Private inventory: full serial, by-id, transport, bytes, sector size and port for source, target, log and rescue devices:
 - Verified offline backup, cloud scope, owner passphrase test and password fallback (outcome only):
 - Source protection, mount/holder/swap checks and log persistence:
