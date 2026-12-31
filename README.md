@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://www.omega23gamma.net/"><img src="assets/omega23gamma.png" width="104" height="104" alt="Omega23Gamma website"></a><br>
+  <strong>Omega23Gamma</strong> · <a href="https://www.omega23gamma.net/">Website</a> · <a href="https://www.twitch.tv/omega23gamma">Twitch</a>
+</p>
+
 # Move an encrypted Omarchy installation to new hardware
 
 **v2.0.1 · Operator field guide · UEFI / GPT / LUKS2 / Btrfs / Limine**
@@ -40,6 +45,8 @@ Copyright © 2026 pmunos3.
 - **Standalone utility scripts — [MIT](scripts/LICENSE).** Project scripts distributed under `scripts/` use MIT unless marked otherwise. Include the copyright and permission notice in copies or substantial portions. This release contains no standalone utility scripts.
 
 These licenses apply to different parts of the project, not as alternatives for the same material. Referenced third-party software retains its own licenses.
+
+The Omega23Gamma name and logo identify the publisher. The CC BY and MIT licenses do not grant rights to the logo or permission to imply endorsement. For adaptations, we recommend using your own header and crediting the source as shown below.
 
 **Example credit** (adjust the changes statement to match your use):
 
